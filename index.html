@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Hub - Watch Your Favorite Movies</title>
+  <link rel="stylesheet" href="landing_style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="logo">Movie Hub</div>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#tvshows">TV Shows</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#upcoming">Upcoming</a></li>
+          <li><a href="#login" class="login-btn">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-background" style="background-image: url('https://images.unsplash.com/photo-1608889175123-8ee362201f81?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-text-wrapper">
+        <h1 class="hero-title">Avengers: Infinity War</h1>
+        <div class="hero-meta">
+          <span class="hero-year">2018</span>
+          <span class="hero-rating">★ 8.4/10</span>
+          <span class="hero-genre">Action • Sci-Fi • Adventure</span>
+        </div>
+        <p class="hero-description">The Avengers and their allies must be willing to sacrifice all in an attempt to defeat Thanos before his blitz of devastation puts an end to the universe.</p>
+        <div class="hero-buttons">
+          <a href="#movies" class="btn btn-primary">Book Now</a>
+          <a href="#movies" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Movies Section -->
+  <section id="movies" class="movies">
+    <div class="section-header">
+      <h2>Popular Movies</h2>
+      <p>Discover the latest blockbusters</p>
+    </div>
+    <div class="movie-row">
+      <div class="movie-card fade-in">
+        <div class="movie-poster">
+          <img src="https://image.tmdb.org/t/p/w780/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker" loading="lazy">
+          <div class="movie-overlay">
+            <button class="play-btn">▶ WATCH</button>
+          </div>
+        </div>
+        <h3>Joker</h3>
+        <p class="movie-year">2019</p>
+      </div>
+
+      <div class="movie-card fade-in">
+        <div class="movie-poster">
+          <img src="https://image.tmdb.org/t/p/w780/6yoghtyTpznpBik8EngEmJskVUO.jpg" alt="Aquaman" loading="lazy">
+          <div class="movie-overlay">
+            <button class="play-btn">▶ WATCH</button>
+          </div>
+        </div>
+        <h3>Aquaman</h3>
+        <p class="movie-year">2018</p>
+      </div>
+
+      <div class="movie-card fade-in">
+        <div class="movie-poster">
+          <img src="https://image.tmdb.org/t/p/w780/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg" alt="Avengers: Endgame" loading="lazy">
+          <div class="movie-overlay">
+            <button class="play-btn">▶ WATCH</button>
+          </div>
+        </div>
+        <h3>Avengers: Endgame</h3>
+        <p class="movie-year">2019</p>
+      </div>
+
+      <div class="movie-card fade-in">
+        <div class="movie-poster">
+          <img src="https://image.tmdb.org/t/p/w780/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Spider-Man: No Way Home" loading="lazy">
+          <div class="movie-overlay">
+            <button class="play-btn">▶ WATCH</button>
+          </div>
+        </div>
+        <h3>Shang-Chi</h3>
+        <p class="movie-year">2021</p>
+      </div>
+
+      <div class="movie-card fade-in">
+        <div class="movie-poster">
+          <img src="https://image.tmdb.org/t/p/w780/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers: Infinity War" loading="lazy">
+          <div class="movie-overlay">
+            <button class="play-btn">▶ WATCH</button>
+          </div>
+        </div>
+        <h3>Avengers: Infinity War</h3>
+        <p class="movie-year">2018</p>
+      </div>
+
+      <div class="movie-card fade-in">
+        <div class="movie-poster">
+          <img src="https://image.tmdb.org/t/p/w780/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg" alt="Parasite" loading="lazy">
+          <div class="movie-overlay">
+            <button class="play-btn">▶ WATCH</button>
+          </div>
+        </div>
+        <h3>Parasite</h3>
+        <p class="movie-year">2019</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Section -->
+  <section id="upcoming" class="upcoming">
+    <div class="section-header">
+      <h2>Upcoming Releases</h2>
+      <p>Coming soon to your screen</p>
+    </div>
+    <div class="upcoming-grid">
+      <div class="upcoming-card fade-in">
+        <div class="upcoming-badge">Coming Soon</div>
+        <img src="https://image.tmdb.org/t/p/w780/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Upcoming Movie 1" loading="lazy">
+        <div class="upcoming-info">
+          <h3>New Release Title</h3>
+          <p>Release: June 2026</p>
+        </div>
+      </div>
+      <div class="upcoming-card fade-in">
+        <div class="upcoming-badge">Coming Soon</div>
+        <img src="https://image.tmdb.org/t/p/w780/6yoghtyTpznpBik8EngEmJskVUO.jpg" alt="Upcoming Movie 2" loading="lazy">
+        <div class="upcoming-info">
+          <h3>Action Adventure</h3>
+          <p>Release: July 2026</p>
+        </div>
+      </div>
+      <div class="upcoming-card fade-in">
+        <div class="upcoming-badge">Coming Soon</div>
+        <img src="https://image.tmdb.org/t/p/w780/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg" alt="Upcoming Movie 3" loading="lazy">
+        <div class="upcoming-info">
+          <h3>Sci-Fi Thriller</h3>
+          <p>Release: August 2026</p>
+        </div>
+      </div>
+      <div class="upcoming-card fade-in">
+        <div class="upcoming-badge">Coming Soon</div>
+        <img src="https://image.tmdb.org/t/p/w780/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg" alt="Upcoming Movie 4" loading="lazy">
+        <div class="upcoming-info">
+          <h3>Fantasy Epic</h3>
+          <p>Release: September 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Movie Hub</h4>
+        <p>Your gateway to cinematic entertainment</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#upcoming">Upcoming</a></li>
+          <li><a href="#tvshows">TV Shows</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">Instagram</a>
+          <a href="#" class="social-link">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Movie Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="landing_script.js"></script>
+</body>
+</html>
